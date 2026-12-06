@@ -6,35 +6,155 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description"
-    content="Srimehar Thirunagari — AI Software Engineer specializing in Generative AI, Agentic AI, LangChain, LangGraph, Enterprise AI, and Automotive AI Systems." />
+    content="Thirunagari Srimehar — Automotive AI Engineer & AI Software Engineer specializing in Generative AI, Agentic AI, RAG, LangChain, LangGraph, MCP, and Android Automotive OS (AAOS)." />
   <meta name="keywords"
-    content="Srimehar Thirunagari, AI Software Engineer, Generative AI, LangChain, LangGraph, Agentic AI, Automotive AI, Enterprise AI, Quest Global, LLM Applications" />
-  <meta name="author" content="Srimehar Thirunagari" />
-  <meta property="og:title" content="Srimehar Thirunagari — AI Software Engineer" />
+    content="Thirunagari Srimehar, Automotive AI Engineer, AI Software Engineer, Generative AI, LangChain, LangGraph, MCP, RAG, Android Automotive OS, AAOS, DIMS, MediaPipe, ONNX Runtime, Quest Global" />
+  <meta name="author" content="Thirunagari Srimehar" />
+  <meta property="og:title" content="Thirunagari Srimehar — Automotive AI Engineer | AI Software Engineer" />
   <meta property="og:description"
-    content="Building Enterprise Generative AI Systems, Intelligent Automotive Platforms, and Production-Ready AI Applications." />
+    content="Engineering Intelligent Systems for the Next Generation of Mobility — Generative AI, Agentic AI, Computer Vision, and Android Automotive OS." />
   <meta property="og:type" content="website" />
   <link rel="stylesheet" href="./assets/css/style.css">
+  <link rel="stylesheet" href="./assets/css/ignition-intro.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
     crossorigin="anonymous" referrerpolicy="no-referrer" />
   <link id="favicon" rel="shortcut icon" href="./assets/images/favicon.png" type="image/x-png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap"
     rel="stylesheet">
-  <title>Srimehar Thirunagari | AI Software Engineer</title>
+  <title>Thirunagari Srimehar | Automotive AI Engineer</title>
 </head>
 
 <body>
 
+  <!-- ===== CINEMATIC AUTOMOTIVE IGNITION EXPERIENCE ===== -->
+  <div id="ignition-overlay" class="ignition-overlay" role="dialog" aria-modal="true"
+    aria-label="Srimehar Automotive Ignition Experience">
+    <div class="ignition-bg-wrap">
+      <picture>
+        <source media="(max-width: 767px)" srcset="./assets/images/Into-mobile.jpg">
+        <img src="./assets/images/Into.png" alt="Luxury beige leather and natural oak automotive cockpit"
+          class="ignition-cockpit-img" id="ignition-cockpit-img" decoding="async"
+          onerror="this.style.opacity='0';">
+      </picture>
+      <div class="ignition-vignette"></div>
+      <div class="ignition-ambient-glow"></div>
+      <div class="ignition-scan-sweep" id="ignition-scan-sweep"></div>
+    </div>
+
+    <div class="ignition-top-bar">
+      <div class="ignition-brand">
+        <span class="ignition-status-dot"></span>
+        <span id="ignition-brand-status">SRIMEHAR AUTOMOTIVE EXPERIENCE // STANDBY</span>
+      </div>
+      <div class="ignition-controls">
+        <button type="button" id="ignition-sound-btn" class="ignition-ctrl-btn" aria-label="Toggle startup sound">
+          <i class="fas fa-volume-mute"></i> Sound: Off
+        </button>
+        <button type="button" id="ignition-skip-btn" class="ignition-ctrl-btn">
+          Skip Intro <i class="fas fa-arrow-right"></i>
+        </button>
+      </div>
+    </div>
+
+    <div class="ignition-center">
+      <!-- Scene 1: Vehicle Standby -->
+      <div class="standby-panel" id="standby-panel">
+        <p class="standby-kicker">SRIMEHAR AUTOMOTIVE EXPERIENCE</p>
+        <h2 class="standby-status">VEHICLE STATUS: STANDBY</h2>
+        <button type="button" id="ignition-start-btn" class="start-vehicle-btn">
+          <i class="fas fa-power-off"></i> START VEHICLE
+        </button>
+        <p class="standby-hint">Press to initialize the experience.</p>
+      </div>
+
+      <!-- Scene 2 & 3: Ignition & Automotive AI Initialization -->
+      <div class="dashboard-init-panel" id="dashboard-init-panel" aria-live="polite">
+        <div class="ignition-seq-message" id="ignition-seq-message"></div>
+        <div class="ai-domain-grid">
+          <div class="ai-domain-card">
+            <span class="domain-label">01 // DRIVER INTELLIGENCE</span>
+            <span class="domain-value">DIMS + MediaPipe</span>
+          </div>
+          <div class="ai-domain-card">
+            <span class="domain-label">02 // AUTOMOTIVE PLATFORM</span>
+            <span class="domain-value">Android Automotive OS</span>
+          </div>
+          <div class="ai-domain-card">
+            <span class="domain-label">03 // GENERATIVE AI</span>
+            <span class="domain-value">RAG + LLMs</span>
+          </div>
+          <div class="ai-domain-card">
+            <span class="domain-label">04 // AGENTIC AI</span>
+            <span class="domain-value">LangChain + LangGraph</span>
+          </div>
+          <div class="ai-domain-card">
+            <span class="domain-label">05 // COMPUTER VISION</span>
+            <span class="domain-value">YOLO + Florence</span>
+          </div>
+          <div class="ai-domain-card">
+            <span class="domain-label">06 // PERSONALIZATION</span>
+            <span class="domain-value">Driver Profiles</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scene 4: Pearl-White Autonomous Concept Vehicle Transition -->
+    <div class="pearl-transition-stage" id="pearl-transition-stage" aria-hidden="true">
+      <div class="pearl-vehicle-wrap" id="pearl-vehicle-wrap">
+        <svg class="pearl-vehicle-svg" viewBox="0 0 640 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="pearlBody" x1="80" y1="60" x2="560" y2="180" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#ffffff" />
+              <stop offset="55%" stop-color="#f5f0e6" />
+              <stop offset="100%" stop-color="#dfd3c0" />
+            </linearGradient>
+            <linearGradient id="pearlGlass" x1="200" y1="58" x2="430" y2="120" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#3b2f24" />
+              <stop offset="100%" stop-color="#1e1711" />
+            </linearGradient>
+          </defs>
+          <ellipse cx="320" cy="198" rx="250" ry="16" fill="rgba(43,33,24,0.16)" />
+          <path d="M72 146 C78 122, 118 106, 178 102 L244 64 C280 50, 382 50, 444 74 L518 104 C554 114, 574 132, 574 152 L566 172 C558 178, 540 180, 520 180 L110 180 C84 180, 70 166, 72 146 Z"
+            fill="url(#pearlBody)" stroke="#b88e56" stroke-width="1.6" />
+          <path d="M196 102 L252 68 C288 57, 376 57, 434 78 L484 102 Z" fill="url(#pearlGlass)" />
+          <path d="M84 136 L124 130" stroke="#e2bd80" stroke-width="3.2" stroke-linecap="round" />
+          <path d="M532 132 L564 138" stroke="#9a7448" stroke-width="2.6" stroke-linecap="round" />
+          <circle cx="168" cy="174" r="30" fill="#2b2118" stroke="#b88e56" stroke-width="2" />
+          <circle cx="168" cy="174" r="16" fill="#e9dfd0" />
+          <circle cx="474" cy="174" r="30" fill="#2b2118" stroke="#b88e56" stroke-width="2" />
+          <circle cx="474" cy="174" r="16" fill="#e9dfd0" />
+        </svg>
+        <p class="pearl-caption">AUTONOMOUS MOBILITY // ENTERING PORTFOLIO</p>
+      </div>
+    </div>
+
+    <div class="ignition-bottom-bar">
+      <div class="ignition-progress-track">
+        <div id="ignition-progress-fill" class="ignition-progress-fill"></div>
+      </div>
+    </div>
+  </div>
+
   <!-- ===== NAVBAR ===== -->
   <header id="header">
-    <a href="#home" class="logo">
-      <span class="logo-bracket">&lt;</span>Srimehar<span class="logo-bracket">/&gt;</span>
+    <a href="#home" class="logo" aria-label="Srimehar Thirunagari Home">
+      <svg class="logo-emblem" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M18 2L32 10V26L18 34L4 26V10L18 2Z" stroke="#9a7448" stroke-width="1.8" fill="rgba(154,116,72,0.08)" />
+        <path d="M23 13.5C23 11.5 20.8 10.5 18 10.5C15.2 10.5 13 11.8 13 13.8C13 15.8 15 16.8 18 17.6C21 18.4 23 19.4 23 21.8C23 24 20.8 25.5 18 25.5C15.2 25.5 13 24.2 13 22"
+          stroke="#2b2118" stroke-width="2.1" stroke-linecap="round" />
+      </svg>
+      <span class="logo-text-group">
+        <span class="logo-wordmark">SRIMEHAR</span>
+        <span class="logo-sub">AUTOMOTIVE AI</span>
+      </span>
+      <span class="hud-pill" title="System Status"><span class="hud-dot"></span>AAOS · AI</span>
     </a>
-    <div id="menu" class="fas fa-bars"></div>
-    <nav class="navbar">
+    <div id="menu" class="fas fa-bars" aria-label="Toggle navigation" role="button" tabindex="0"></div>
+    <nav class="navbar" aria-label="Primary Navigation">
       <ul>
         <li><a href="#home" class="active">Home</a></li>
         <li><a href="#about">About</a></li>
@@ -43,6 +163,7 @@
         <li><a href="#projects">Projects</a></li>
         <li><a href="#automotive">Automotive AI</a></li>
         <li><a href="#education">Education</a></li>
+        <li><a href="#achievements">Achievements</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
@@ -50,111 +171,211 @@
 
   <!-- ===== HERO SECTION ===== -->
   <section class="home" id="home">
-    <canvas id="neural-canvas"></canvas>
+    <canvas id="cockpit-grid-canvas" aria-hidden="true"></canvas>
     <div class="hero-content">
       <div class="hero-badge">
         <span class="badge-dot"></span>
-        Available for AI Roles
+        <span>SYSTEM READY // AUTOMOTIVE AI &amp; AAOS</span>
       </div>
       <h1 class="hero-name">
-        Srimehar <span class="gradient-text">Thirunagari</span>
+        THIRUNAGARI <span class="gradient-text">SRIMEHAR</span>
       </h1>
-      <h2 class="hero-title">AI Software Engineer</h2>
+      <h2 class="hero-title">AUTOMOTIVE AI ENGINEER | AI SOFTWARE ENGINEER</h2>
+      <p class="hero-headline">
+        Engineering Intelligent Systems for the Next Generation of Mobility.
+      </p>
       <p class="hero-subtitle">
-        I am into <span class="typing-text"></span>
+        Focus: <span class="typing-text"></span>
       </p>
       <p class="hero-desc">
-        Building Enterprise Generative AI Systems, Intelligent Automotive Platforms,<br>and Production-Ready AI
-        Applications.
+        Building intelligent automotive software and AI-powered applications through Generative AI,
+        Agentic AI, Computer Vision, and Android Automotive technologies.
       </p>
       <div class="hero-buttons">
         <a href="https://drive.google.com/file/d/1wIpA-aGFbPrKoQnB_FHZ7ksSVrYISrGo/view?usp=sharing" target="_blank"
-          class="btn btn-primary" id="hero-resume-btn">
+          rel="noopener noreferrer" class="btn btn-primary" id="hero-resume-btn">
           <i class="fas fa-download"></i> Download Resume
         </a>
         <a href="#projects" class="btn btn-secondary" id="hero-projects-btn">
-          <i class="fas fa-rocket"></i> View Projects
+          <i class="fas fa-layer-group"></i> Explore Projects
         </a>
         <a href="#contact" class="btn btn-ghost" id="hero-contact-btn">
           <i class="fas fa-paper-plane"></i> Contact Me
         </a>
       </div>
       <div class="hero-socials">
-        <a href="https://www.linkedin.com/in/srimehar-thirunagari-18b82a268/" target="_blank" aria-label="LinkedIn"
-          class="social-link linkedin-link">
+        <a href="https://www.linkedin.com/in/srimehar-thirunagari-18b82a268/" target="_blank" rel="noopener noreferrer"
+          aria-label="LinkedIn" class="social-link linkedin-link">
           <i class="fab fa-linkedin"></i>
         </a>
-        <a href="https://x.com/srimehar1" target="_blank" aria-label="Twitter" class="social-link twitter-link">
-          <i class="fab fa-x-twitter"></i>
+        <a href="https://github.com/Mehar123456" target="_blank" rel="noopener noreferrer" aria-label="GitHub"
+          class="social-link github-link">
+          <i class="fab fa-github"></i>
         </a>
         <a href="mailto:thirunagarisrimehar@gmail.com" aria-label="Email" class="social-link email-link">
           <i class="fas fa-envelope"></i>
         </a>
       </div>
     </div>
+
+    <!-- Automotive Intelligence HUD Visualization -->
     <div class="hero-visual">
-      <div class="ai-brain-container">
-        <div class="ai-brain">
-          <div class="brain-ring ring-1"></div>
-          <div class="brain-ring ring-2"></div>
-          <div class="brain-ring ring-3"></div>
-          <div class="brain-core">
-            <i class="fas fa-brain"></i>
+      <div class="hud-cockpit" id="hud-cockpit">
+        <div class="hud-header-bar">
+          <span class="hud-code">SYS.TELEMETRY // V-AI-01</span>
+          <span class="hud-status"><span class="hud-dot"></span> ACTIVE</span>
+        </div>
+
+        <div class="vehicle-hud-stage" id="vehicle-interactive-stage" tabindex="0"
+          aria-label="Interactive Vehicle Telemetry and Driver Intelligence System">
+          <div class="hud-radar-ring ring-outer"></div>
+          <div class="hud-radar-ring ring-inner"></div>
+          <div class="scan-beam" aria-hidden="true"></div>
+          <span class="detect-point dp-1" aria-hidden="true"></span>
+          <span class="detect-point dp-2" aria-hidden="true"></span>
+          <span class="detect-point dp-3" aria-hidden="true"></span>
+
+          <!-- Top-down Technical Vehicle Silhouette SVG (Retained & Enhanced) -->
+          <svg class="vehicle-svg" viewBox="0 0 260 420" fill="none" xmlns="http://www.w3.org/2000/svg"
+            aria-label="Automotive AI Vehicle Telemetry Diagram">
+            <defs>
+              <linearGradient id="chassisGrad" x1="130" y1="20" x2="130" y2="400" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95" />
+                <stop offset="55%" stop-color="#f3ede2" stop-opacity="0.9" />
+                <stop offset="100%" stop-color="#dfd3c0" stop-opacity="0.9" />
+              </linearGradient>
+              <linearGradient id="cabinGrad" x1="130" y1="100" x2="130" y2="310" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#3a2d21" stop-opacity="0.88" />
+                <stop offset="100%" stop-color="#231911" stop-opacity="0.94" />
+              </linearGradient>
+              <linearGradient id="heroHeadlightGrad" x1="130" y1="0" x2="130" y2="42" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#d4af76" stop-opacity="0" />
+                <stop offset="100%" stop-color="#d4af76" stop-opacity="0.5" />
+              </linearGradient>
+            </defs>
+            <!-- Subtle Headlight Illumination Cones -->
+            <polygon class="hero-headlight-cone" points="68,38 42,-4 96,-4 88,32" fill="url(#heroHeadlightGrad)" />
+            <polygon class="hero-headlight-cone" points="192,38 218,-4 164,-4 172,32" fill="url(#heroHeadlightGrad)" />
+
+            <!-- Centerline & Sensor Axes -->
+            <line x1="130" y1="10" x2="130" y2="410" stroke="rgba(154,116,72,0.28)" stroke-dasharray="4 4" />
+            <line x1="20" y1="210" x2="240" y2="210" stroke="rgba(154,116,72,0.22)" stroke-dasharray="4 4" />
+
+            <!-- Outer Body Silhouette (Pearl-White & Champagne Trim) -->
+            <path
+              d="M72 48 C76 26, 98 18, 130 18 C162 18, 184 26, 188 48 L196 112 C202 126, 204 142, 204 162 L204 295 C204 335, 198 372, 184 392 C170 402, 150 404, 130 404 C110 404, 90 402, 76 392 C62 372, 56 335, 56 295 L56 162 C56 142, 58 126, 64 112 Z"
+              fill="url(#chassisGrad)" stroke="#9a7448" stroke-width="1.8" />
+
+            <!-- Hood Lines -->
+            <path d="M84 48 Q130 36 176 48" stroke="rgba(154,116,72,0.5)" stroke-width="1.2" />
+            <path d="M90 102 L170 102" stroke="rgba(154,116,72,0.45)" stroke-width="1.2" />
+
+            <!-- Windshield & Cabin -->
+            <path
+              d="M76 112 L184 112 L174 165 L86 165 Z"
+              fill="url(#cabinGrad)" stroke="#b88e56" stroke-width="1.2" />
+            <rect x="82" y="168" width="96" height="122" rx="14" fill="rgba(43,33,24,0.88)"
+              stroke="rgba(184,142,86,0.55)" stroke-width="1.2" />
+            <!-- Rear Glass -->
+            <path d="M86 295 L174 295 L164 342 L96 342 Z" fill="url(#cabinGrad)" stroke="rgba(184,142,86,0.5)"
+              stroke-width="1.2" />
+
+            <!-- Cockpit / DIMS / Infotainment Nodes inside Cabin -->
+            <rect x="96" y="182" width="68" height="16" rx="4" fill="rgba(212,175,118,0.22)" stroke="#d4af76"
+              stroke-width="1" />
+            <circle cx="108" cy="222" r="8" fill="rgba(212,175,118,0.28)" stroke="#d4af76" stroke-width="1.2" />
+            <circle cx="152" cy="222" r="8" fill="rgba(184,142,86,0.25)" stroke="#b88e56" stroke-width="1.2" />
+            <circle cx="130" cy="264" r="6" fill="#d4af76" opacity="0.9" />
+
+            <!-- Headlights & Taillights -->
+            <path d="M68 42 L88 32" stroke="#e2bd80" stroke-width="2.6" stroke-linecap="round" />
+            <path d="M192 42 L172 32" stroke="#e2bd80" stroke-width="2.6" stroke-linecap="round" />
+            <path d="M76 388 L108 394" stroke="#9a7448" stroke-width="2.2" stroke-linecap="round" />
+            <path d="M184 388 L152 394" stroke="#9a7448" stroke-width="2.2" stroke-linecap="round" />
+          </svg>
+
+          <!-- Specialization Telemetry Callouts -->
+          <div class="hud-node node-tl">
+            <span class="node-code">01</span>
+            <span>Automotive AI</span>
           </div>
-          <div class="orbit orbit-1">
-            <div class="orbit-dot" style="--icon:'🤖'"></div>
+          <div class="hud-node node-tr">
+            <span class="node-code">02</span>
+            <span>Agentic AI</span>
           </div>
-          <div class="orbit orbit-2">
-            <div class="orbit-dot" style="--icon:'⚡'"></div>
+          <div class="hud-node node-ml">
+            <span class="node-code">03</span>
+            <span>Android Automotive OS</span>
           </div>
-          <div class="orbit orbit-3">
-            <div class="orbit-dot" style="--icon:'🔗'"></div>
+          <div class="hud-node node-mr">
+            <span class="node-code">04</span>
+            <span>Generative AI</span>
+          </div>
+          <div class="hud-node node-bl">
+            <span class="node-code">05</span>
+            <span>Computer Vision</span>
+          </div>
+          <div class="hud-node node-br">
+            <span class="node-code">06</span>
+            <span>Intelligent Personalization</span>
+          </div>
+
+          <!-- Simulated Driver Intelligence Personalization Panel (Hover / Click) -->
+          <div class="dims-panel" id="dims-panel" aria-live="polite">
+            <div class="dims-panel-header">
+              <span class="hud-code">DRIVER INTELLIGENCE SYSTEM</span>
+              <span class="dims-profile-badge" id="dims-profile-badge">PROFILE A // ACTIVE</span>
+            </div>
+            <ul class="dims-state-list">
+              <li><span>Driver Recognition</span><strong class="state-active">Active</strong></li>
+              <li><span>Profile Management</span><strong class="state-ready">Ready</strong></li>
+              <li><span>Cabin Personalization</span><strong class="state-active">Active</strong></li>
+              <li><span>Preference Restoration</span><strong class="state-ready">Ready</strong></li>
+              <li><span>Automotive AI Assistant</span><strong class="state-online">Online</strong></li>
+            </ul>
+            <div class="dims-profile-controls">
+              <button type="button" class="dims-profile-btn active" data-profile="A">Driver Profile A</button>
+              <button type="button" class="dims-profile-btn" data-profile="B">Driver Profile B</button>
+            </div>
+            <div class="dims-applied-bar" id="dims-applied-bar">
+              DIMS + AAOS: Seat, Cabin &amp; App Preferences Restored
+            </div>
           </div>
         </div>
-        <div class="tech-tags">
-          <span class="tech-tag tag-1">LangChain</span>
-          <span class="tech-tag tag-2">LangGraph</span>
-          <span class="tech-tag tag-3">LLMs</span>
-          <span class="tech-tag tag-4">RAG</span>
-          <span class="tech-tag tag-5">Automotive AI</span>
-          <span class="tech-tag tag-6">Spring Boot</span>
+
+        <div class="hud-footer-bar">
+          <span>DIMS · MEDIAPIPE</span>
+          <span>QWEN3-30B · RAG</span>
+          <button type="button" id="replay-ignition-btn" class="replay-ignition-btn" title="Replay Ignition Experience">
+            <i class="fas fa-power-off"></i> Replay Ignition
+          </button>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ===== STATS SECTION ===== -->
-  <section class="stats" id="stats">
+  <!-- ===== TELEMETRY SUMMARY STRIP ===== -->
+  <section class="stats" id="stats" aria-label="Engineering Telemetry Highlights">
     <div class="stats-grid">
       <div class="stat-card" data-target="1">
         <div class="stat-icon"><i class="fas fa-briefcase"></i></div>
         <div class="stat-number"><span class="counter">0</span>+</div>
-        <div class="stat-label">Years Experience</div>
-      </div>
-      <div class="stat-card" data-target="10">
-        <div class="stat-icon"><i class="fas fa-cubes"></i></div>
-        <div class="stat-number"><span class="counter">0</span>+</div>
-        <div class="stat-label">Enterprise AI Modules</div>
+        <div class="stat-label">Year Industry Experience</div>
       </div>
       <div class="stat-card" data-target="100">
-        <div class="stat-icon"><i class="fas fa-layer-group"></i></div>
+        <div class="stat-icon"><i class="fas fa-toolbox"></i></div>
         <div class="stat-number"><span class="counter">0</span>+</div>
-        <div class="stat-label">Reusable UI Components</div>
-      </div>
-      <div class="stat-card" data-target="1000">
-        <div class="stat-icon"><i class="fas fa-project-diagram"></i></div>
-        <div class="stat-number"><span class="counter">0</span>+</div>
-        <div class="stat-label">Design Nodes Supported</div>
+        <div class="stat-label">MCP User-Assistance Tools</div>
       </div>
       <div class="stat-card" data-target="5">
-        <div class="stat-icon"><i class="fas fa-robot"></i></div>
-        <div class="stat-number"><span class="counter">0</span>+</div>
-        <div class="stat-label">AI Applications</div>
+        <div class="stat-icon"><i class="fas fa-heartbeat"></i></div>
+        <div class="stat-number"><span class="counter">0</span></div>
+        <div class="stat-label">CAN Health Telemetry Params</div>
       </div>
       <div class="stat-card" data-target="20">
-        <div class="stat-icon"><i class="fas fa-code"></i></div>
+        <div class="stat-icon"><i class="fas fa-microchip"></i></div>
         <div class="stat-number"><span class="counter">0</span>+</div>
-        <div class="stat-label">Technologies</div>
+        <div class="stat-label">AI &amp; Automotive Technologies</div>
       </div>
     </div>
   </section>
@@ -162,15 +383,16 @@
   <!-- ===== ABOUT SECTION ===== -->
   <section class="about" id="about">
     <div class="section-header">
-      <span class="section-tag">About Me</span>
-      <h2 class="heading">Who <span>I Am</span></h2>
+      <span class="section-tag">System Profile</span>
+      <h2 class="heading">About <span>Me</span></h2>
     </div>
     <div class="about-grid">
       <div class="about-image">
         <div class="image-wrapper">
-          <img draggable="false" src="./assets/images/profile2.jpg" alt="Srimehar Thirunagari - AI Software Engineer">
+          <img draggable="false" src="./assets/images/profile2.jpg" loading="lazy" decoding="async"
+            alt="Thirunagari Srimehar - Automotive AI Software Engineer">
           <div class="image-overlay">
-            <div class="overlay-tag">AI Software Engineer</div>
+            <div class="overlay-tag">Automotive AI &amp; AAOS Engineer</div>
           </div>
         </div>
         <div class="about-quick-info">
@@ -193,203 +415,195 @@
         </div>
       </div>
       <div class="about-content">
-        <h3>Srimehar Thirunagari</h3>
+        <h3>Thirunagari Srimehar</h3>
         <span class="about-role">Software Engineer – AI Applications @ Quest Global</span>
         <p>
-          I'm an AI-focused Software Engineer with <strong>1 Year of industry experience</strong> designing and
-          deploying enterprise-grade intelligent systems. At <strong>Quest Global</strong>, I architect and develop
-          production-ready AI platforms for automotive use cases — combining the power of
-          <strong>Generative AI, Agentic Workflows, and Multimodal Intelligence</strong> to solve complex real-world
-          problems.
+          I am an AI-focused Software Engineer with <strong>1 year of professional experience</strong> developing
+          Generative AI applications, Agentic AI workflows, and automotive software solutions.
         </p>
         <p>
-          My work spans <strong>LangChain, LangGraph, HuggingFace Transformers, OpenAI, and Google Gemini</strong>
-          for building scalable AI pipelines, alongside <strong>Spring Boot and WebSockets</strong> for enterprise
-          backend services. I specialize in embedding AI into real-world systems that demand performance,
-          reliability, and long-term maintainability.
+          My work spans building <strong>Retrieval-Augmented Generation (RAG)</strong> systems, leveraging
+          <strong>Large Language Models (LLMs)</strong> such as Qwen3-30B-A3B and Llama, and orchestrating AI agents
+          with <strong>LangChain, LangGraph, and Model Context Protocol (MCP)</strong> alongside backend services,
+          REST APIs, and WebSockets.
         </p>
         <p>
-          I'm deeply passionate about the intersection of <strong>AI and Automotive Engineering</strong> —
-          particularly <strong>Android Automotive, HMI systems, and AI-driven personalization</strong> for
-          next-generation vehicle experiences.
+          In the automotive domain, I have hands-on experience integrating AI with <strong>Android Automotive OS
+            (AAOS)</strong>, including <strong>automotive HMI design understanding</strong>,
+          <strong>MediaPipe-based multi-driver recognition (DIMS)</strong>, <strong>adaptive personalization</strong>,
+          and <strong>on-device predictive vehicle maintenance</strong> using ONNX Runtime.
         </p>
         <div class="about-specializations">
-          <span class="spec-tag"><i class="fas fa-check-circle"></i> Generative AI</span>
-          <span class="spec-tag"><i class="fas fa-check-circle"></i> Agentic AI</span>
-          <span class="spec-tag"><i class="fas fa-check-circle"></i> LangChain / LangGraph</span>
-          <span class="spec-tag"><i class="fas fa-check-circle"></i> Automotive AI</span>
-          <span class="spec-tag"><i class="fas fa-check-circle"></i> Enterprise Backend</span>
-          <span class="spec-tag"><i class="fas fa-check-circle"></i> LLM Applications</span>
+          <span class="spec-tag"><i class="fas fa-check-circle"></i> Generative AI &amp; LLMs</span>
+          <span class="spec-tag"><i class="fas fa-check-circle"></i> RAG &amp; Semantic Search</span>
+          <span class="spec-tag"><i class="fas fa-check-circle"></i> Agentic AI &amp; MCP</span>
+          <span class="spec-tag"><i class="fas fa-check-circle"></i> Android Automotive OS</span>
+          <span class="spec-tag"><i class="fas fa-check-circle"></i> Driver Recognition</span>
+          <span class="spec-tag"><i class="fas fa-check-circle"></i> Predictive Maintenance</span>
         </div>
         <div class="about-cta">
           <a href="https://drive.google.com/file/d/1wIpA-aGFbPrKoQnB_FHZ7ksSVrYISrGo/view?usp=sharing" target="_blank"
-            class="btn btn-primary" id="about-resume-btn">
+            rel="noopener noreferrer" class="btn btn-primary" id="about-resume-btn">
             <i class="fas fa-file-alt"></i> View Resume
           </a>
           <a href="https://www.linkedin.com/in/srimehar-thirunagari-18b82a268/" target="_blank"
-            class="btn btn-secondary" id="about-linkedin-btn">
+            rel="noopener noreferrer" class="btn btn-secondary" id="about-linkedin-btn">
             <i class="fab fa-linkedin"></i> LinkedIn
+          </a>
+          <a href="https://github.com/Mehar123456" target="_blank" rel="noopener noreferrer" class="btn btn-ghost"
+            id="about-github-btn">
+            <i class="fab fa-github"></i> GitHub
           </a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ===== SKILLS SECTION ===== -->
+  <!-- ===== SKILLS ECOSYSTEM SECTION ===== -->
   <section class="skills" id="skills">
     <div class="section-header">
-      <span class="section-tag">Technical Stack</span>
-      <h2 class="heading">Skills & <span>Expertise</span></h2>
-      <p class="section-desc">A comprehensive toolkit for building enterprise AI systems from model to production.</p>
+      <span class="section-tag">Technology Ecosystem</span>
+      <h2 class="heading">Technical <span>Skills</span></h2>
+      <p class="section-desc">Interactive automotive AI and software engineering stack verified against my resume.</p>
+    </div>
+
+    <div class="skills-filter-bar" role="tablist" aria-label="Skill Categories">
+      <button class="skill-filter-btn active" data-filter="all" role="tab" aria-selected="true">All Systems</button>
+      <button class="skill-filter-btn" data-filter="genai" role="tab" aria-selected="false">Generative &amp; Agentic AI</button>
+      <button class="skill-filter-btn" data-filter="frameworks" role="tab" aria-selected="false">Frameworks &amp; Models</button>
+      <button class="skill-filter-btn" data-filter="automotive" role="tab" aria-selected="false">Android &amp; Automotive</button>
+      <button class="skill-filter-btn" data-filter="backend" role="tab" aria-selected="false">Backend &amp; Data</button>
+      <button class="skill-filter-btn" data-filter="tools" role="tab" aria-selected="false">Dev Tools</button>
     </div>
 
     <div class="skills-categories">
 
-      <div class="skill-category">
+      <div class="skill-category" data-category="genai">
         <div class="category-header">
-          <div class="category-icon gen-ai-icon"><i class="fas fa-brain"></i></div>
-          <h3>Generative AI</h3>
+          <div class="category-icon"><i class="fas fa-brain"></i></div>
+          <div>
+            <h3>Generative AI &amp; LLMs</h3>
+            <span class="category-code">MODULE // GEN-AI-01</span>
+          </div>
         </div>
-        <div class="skills-grid" id="skillsContainer-genai">
-          <div class="skill-card"><img src="https://img.icons8.com/color/48/langchain.png"
-              onerror="this.src='https://img.icons8.com/fluency/48/link.png'" alt="LangChain"><span>LangChain</span>
-          </div>
-          <div class="skill-card"><img src="https://img.icons8.com/color/48/graph.png"
-              onerror="this.src='https://img.icons8.com/fluency/48/workflow.png'" alt="LangGraph"><span>LangGraph</span>
-          </div>
-          <div class="skill-card"><img src="https://img.icons8.com/color/48/openai.png"
-              onerror="this.src='https://img.icons8.com/fluency/48/artificial-intelligence.png'"
-              alt="OpenAI"><span>OpenAI API</span></div>
-          <div class="skill-card"><img src="https://img.icons8.com/color/48/google-gemini.png"
-              onerror="this.src='https://img.icons8.com/color/48/google-logo.png'" alt="Gemini"><span>Google
-              Gemini</span></div>
-          <div class="skill-card"><img src="https://img.icons8.com/color/48/hugging-face.png"
-              onerror="this.src='https://img.icons8.com/fluency/48/robot.png'"
-              alt="HuggingFace"><span>HuggingFace</span></div>
-          <div class="skill-card"><img src="https://img.icons8.com/color/48/artificial-intelligence.png"
-              alt="RAG"><span>RAG Pipelines</span></div>
-          <div class="skill-card"><img src="https://img.icons8.com/fluency/48/chatbot.png"
-              alt="Agentic AI"><span>Agentic AI</span></div>
-          <div class="skill-card"><img src="https://img.icons8.com/color/48/api-settings.png" alt="MCP"><span>MCP /
-              A2A</span></div>
-          <div class="skill-card"><img src="https://img.icons8.com/fluency/48/search.png"
-              alt="Vector Search"><span>Vector Search</span></div>
-          <div class="skill-card"><img src="https://img.icons8.com/color/48/edit--v1.png"
-              onerror="this.src='https://img.icons8.com/fluency/48/edit.png'" alt="Prompt Engineering"><span>Prompt
-              Engineering</span></div>
+        <div class="skill-chips">
+          <span class="skill-chip">Generative AI</span>
+          <span class="skill-chip">Large Language Models (LLMs)</span>
+          <span class="skill-chip">Agentic AI</span>
+          <span class="skill-chip">AI Agents</span>
+          <span class="skill-chip">Prompt Engineering</span>
+          <span class="skill-chip">RAG</span>
+          <span class="skill-chip">Semantic Search</span>
+          <span class="skill-chip">Embeddings</span>
+          <span class="skill-chip">Function Calling</span>
         </div>
       </div>
 
-      <div class="skill-category">
+      <div class="skill-category" data-category="frameworks">
         <div class="category-header">
-          <div class="category-icon models-icon"><i class="fas fa-microchip"></i></div>
-          <h3>AI Models</h3>
+          <div class="category-icon"><i class="fas fa-diagram-project"></i></div>
+          <div>
+            <h3>AI Frameworks &amp; Tools</h3>
+            <span class="category-code">MODULE // ORCHESTRATION-02</span>
+          </div>
         </div>
-        <div class="skills-grid">
-          <div class="skill-card"><img src="https://img.icons8.com/color/48/llm.png"
-              onerror="this.src='https://img.icons8.com/fluency/48/robot-2.png'" alt="Llama"><span>Llama 3.x</span>
-          </div>
-          <div class="skill-card"><img src="https://img.icons8.com/color/48/data-configuration.png"
-              alt="Qwen"><span>Qwen</span></div>
-          <div class="skill-card"><img src="https://img.icons8.com/fluency/48/camera.png"
-              onerror="this.src='https://img.icons8.com/color/48/photo.png'" alt="Florence-2"><span>Florence-2</span>
-          </div>
-          <div class="skill-card"><img src="https://img.icons8.com/fluency/48/brain.png"
-              onerror="this.src='https://img.icons8.com/color/48/thinking.png'" alt="Embedding Models"><span>Embedding
-              Models</span></div>
-          <div class="skill-card"><img src="https://img.icons8.com/fluency/48/layers.png"
-              onerror="this.src='https://img.icons8.com/color/48/stack.png'" alt="Multimodal AI"><span>Multimodal
-              AI</span></div>
-          <div class="skill-card"><img src="https://img.icons8.com/fluency/48/search--v1.png"
-              onerror="this.src='https://img.icons8.com/fluency/48/search.png'" alt="Semantic Search"><span>Semantic
-              Search</span></div>
+        <div class="skill-chips">
+          <span class="skill-chip">LangChain</span>
+          <span class="skill-chip">LangGraph</span>
+          <span class="skill-chip">Model Context Protocol (MCP)</span>
+          <span class="skill-chip">Hugging Face Transformers</span>
+          <span class="skill-chip">Google Gemini API</span>
+          <span class="skill-chip">Ollama</span>
         </div>
       </div>
 
-      <div class="skill-category">
+      <div class="skill-category" data-category="frameworks">
         <div class="category-header">
-          <div class="category-icon backend-icon"><i class="fas fa-server"></i></div>
-          <h3>Backend & APIs</h3>
-        </div>
-        <div class="skills-grid">
-          <div class="skill-card"><img src="https://img.icons8.com/color/48/python--v1.png"
-              alt="Python"><span>Python</span></div>
-          <div class="skill-card"><img src="https://img.icons8.com/color/48/java-coffee-cup-logo--v1.png"
-              alt="Java"><span>Java</span></div>
-          <div class="skill-card"><img src="https://img.icons8.com/color/48/spring-logo.png"
-              alt="Spring Boot"><span>Spring Boot</span></div>
-          <div class="skill-card"><img src="https://img.icons8.com/color/48/rest-api.png"
-              onerror="this.src='https://img.icons8.com/fluency/48/api.png'" alt="REST API"><span>REST APIs</span></div>
-          <div class="skill-card"><img src="https://img.icons8.com/color/48/cloud-connection.png"
-              onerror="this.src='https://img.icons8.com/color/48/wi-fi.png'" alt="WebSockets"><span>WebSockets</span>
+          <div class="category-icon"><i class="fas fa-microchip"></i></div>
+          <div>
+            <h3>AI Models</h3>
+            <span class="category-code">MODULE // MODELS-03</span>
           </div>
-          <div class="skill-card"><img src="https://img.icons8.com/color/48/c-plus-plus-logo.png"
-              alt="C++"><span>C++</span></div>
+        </div>
+        <div class="skill-chips">
+          <span class="skill-chip">Qwen3-30B-A3B</span>
+          <span class="skill-chip">Llama</span>
+          <span class="skill-chip">Florence-2</span>
+          <span class="skill-chip">YOLO</span>
+          <span class="skill-chip">Gemini</span>
+          <span class="skill-chip">MediaPipe</span>
+          <span class="skill-chip">Random Forest</span>
         </div>
       </div>
 
-      <div class="skill-category">
+      <div class="skill-category" data-category="automotive">
         <div class="category-header">
-          <div class="category-icon db-icon"><i class="fas fa-database"></i></div>
-          <h3>Databases</h3>
+          <div class="category-icon"><i class="fas fa-car"></i></div>
+          <div>
+            <h3>Android &amp; Automotive Systems</h3>
+            <span class="category-code">MODULE // AAOS-04</span>
+          </div>
         </div>
-        <div class="skills-grid">
-          <div class="skill-card"><img src="https://img.icons8.com/color/48/postgreesql.png"
-              onerror="this.src='https://img.icons8.com/fluency/48/database.png'"
-              alt="PostgreSQL"><span>PostgreSQL</span></div>
-          <div class="skill-card"><img src="https://img.icons8.com/color/48/mysql-logo.png"
-              alt="MySQL"><span>MySQL</span></div>
-          <div class="skill-card"><img src="https://img.icons8.com/color/48/database.png"
-              onerror="this.src='https://img.icons8.com/fluency/48/database.png'" alt="ChromaDB"><span>ChromaDB</span>
-          </div>
-          <div class="skill-card"><img src="https://img.icons8.com/color/48/pinecone.png"
-              onerror="this.src='https://img.icons8.com/fluency/48/server.png'" alt="Pinecone"><span>Pinecone</span>
-          </div>
+        <div class="skill-chips">
+          <span class="skill-chip">Android Automotive OS (AAOS)</span>
+          <span class="skill-chip">Android System Services</span>
+          <span class="skill-chip">DIMS Integration</span>
+          <span class="skill-chip">ONNX Runtime (On-Device)</span>
+          <span class="skill-chip">Java</span>
         </div>
       </div>
 
-      <div class="skill-category">
+      <div class="skill-category" data-category="backend">
         <div class="category-header">
-          <div class="category-icon devops-icon"><i class="fas fa-cogs"></i></div>
-          <h3>DevOps & Tools</h3>
+          <div class="category-icon"><i class="fas fa-server"></i></div>
+          <div>
+            <h3>Programming, Backend &amp; APIs</h3>
+            <span class="category-code">MODULE // API-05</span>
+          </div>
         </div>
-        <div class="skills-grid">
-          <div class="skill-card"><img src="https://img.icons8.com/color/48/docker.png" alt="Docker"><span>Docker</span>
-          </div>
-          <div class="skill-card"><img src="https://img.icons8.com/color/48/git.png" alt="Git"><span>Git / GitLab</span>
-          </div>
-          <div class="skill-card"><img src="https://img.icons8.com/color/48/linux.png" alt="Linux"><span>Linux</span>
-          </div>
-          <div class="skill-card"><img src="https://img.icons8.com/dusk/48/postman-api.png"
-              onerror="this.src='https://img.icons8.com/fluency/48/send.png'" alt="Postman"><span>Postman</span></div>
-          <div class="skill-card"><img src="https://img.icons8.com/color/48/jira.png" alt="Jira"><span>Jira</span></div>
-          <div class="skill-card"><img src="https://img.icons8.com/color/48/visual-studio-code-2019.png"
-              alt="VS Code"><span>VS Code</span></div>
+        <div class="skill-chips">
+          <span class="skill-chip">Python</span>
+          <span class="skill-chip">Java</span>
+          <span class="skill-chip">FastAPI</span>
+          <span class="skill-chip">REST APIs</span>
+          <span class="skill-chip">WebSockets</span>
+          <span class="skill-chip">OAuth 2.0</span>
         </div>
       </div>
 
-      <div class="skill-category">
+      <div class="skill-category" data-category="backend">
         <div class="category-header">
-          <div class="category-icon auto-icon"><i class="fas fa-car-side"></i></div>
-          <h3>Automotive AI</h3>
-        </div>
-        <div class="skills-grid">
-          <div class="skill-card"><img src="https://img.icons8.com/color/48/android-automobile.png"
-              onerror="this.src='https://img.icons8.com/color/48/android-os.png'" alt="Android Automotive"><span>Android
-              Automotive</span></div>
-          <div class="skill-card"><img src="https://img.icons8.com/color/48/hmi.png"
-              onerror="this.src='https://img.icons8.com/fluency/48/touchscreen.png'" alt="HMI"><span>Vehicle HMI</span>
+          <div class="category-icon"><i class="fas fa-database"></i></div>
+          <div>
+            <h3>Databases &amp; Vector Stores</h3>
+            <span class="category-code">MODULE // DATA-06</span>
           </div>
-          <div class="skill-card"><img src="https://img.icons8.com/color/48/qml.png"
-              onerror="this.src='https://img.icons8.com/fluency/48/code.png'" alt="QML"><span>QML</span></div>
-          <div class="skill-card"><img src="https://img.icons8.com/color/48/cluster.png"
-              onerror="this.src='https://img.icons8.com/fluency/48/dashboard.png'" alt="Cluster"><span>Instrument
-              Cluster</span></div>
-          <div class="skill-card"><img src="https://img.icons8.com/fluency/48/multimedia.png"
-              onerror="this.src='https://img.icons8.com/color/48/music.png'"
-              alt="Infotainment"><span>Infotainment</span></div>
-          <div class="skill-card"><img src="https://img.icons8.com/color/48/figma.png" alt="Figma HMI"><span>Figma →
-              HMI</span></div>
+        </div>
+        <div class="skill-chips">
+          <span class="skill-chip">MySQL</span>
+          <span class="skill-chip">ChromaDB</span>
+          <span class="skill-chip">Pinecone</span>
+        </div>
+      </div>
+
+      <div class="skill-category" data-category="tools">
+        <div class="category-header">
+          <div class="category-icon"><i class="fas fa-terminal"></i></div>
+          <div>
+            <h3>Tools &amp; Platforms</h3>
+            <span class="category-code">MODULE // DEVOPS-07</span>
+          </div>
+        </div>
+        <div class="skill-chips">
+          <span class="skill-chip">Git</span>
+          <span class="skill-chip">GitLab</span>
+          <span class="skill-chip">GitHub</span>
+          <span class="skill-chip">Docker</span>
+          <span class="skill-chip">Linux</span>
+          <span class="skill-chip">VS Code</span>
+          <span class="skill-chip">Postman</span>
+          <span class="skill-chip">Jira</span>
+          <span class="skill-chip">AAOS</span>
         </div>
       </div>
 
@@ -399,9 +613,9 @@
   <!-- ===== EXPERIENCE SECTION ===== -->
   <section class="experience" id="experience">
     <div class="section-header">
-      <span class="section-tag">Career Path</span>
+      <span class="section-tag">Career Telemetry</span>
       <h2 class="heading">Professional <span>Experience</span></h2>
-      <p class="section-desc">Building enterprise AI solutions that power real-world automotive platforms.</p>
+      <p class="section-desc">Engineering Generative AI, Agentic AI, and Android Automotive systems in production.</p>
     </div>
 
     <div class="experience-timeline">
@@ -429,79 +643,54 @@
         <div class="exp-highlights">
           <div class="highlight-item">
             <i class="fas fa-chevron-right"></i>
-            <span>Contributed to an enterprise AI platform comprising <strong>10+ modular components</strong> for
-              automotive HMI extraction, semantic processing, and intelligent design automation.</span>
+            <span>Developed <strong>UI-Genie</strong>, a RAG-based Generative AI system that transforms automotive HMI
+              designs from Figma into structured JSON metadata using hierarchical and semantic parsing.</span>
           </div>
           <div class="highlight-item">
             <i class="fas fa-chevron-right"></i>
-            <span>Engineered backend services and real-time WebSocket synchronization supporting <strong>1,000+ design
-                nodes</strong> and <strong>100+ automotive UI components</strong> across complex HMI screens.</span>
+            <span>Integrated <strong>Qwen3-30B-A3B</strong> for AI-powered semantic understanding, UI component
+              identification, descriptive naming, and contextual classification across multiple automotive HMI screens.</span>
           </div>
           <div class="highlight-item">
             <i class="fas fa-chevron-right"></i>
-            <span>Collaborated with cross-functional teams to integrate multimodal AI workflows across <strong>10+
-                platform modules</strong>, supporting enterprise automotive HMI applications.</span>
+            <span>Designed semantic processing and retrieval workflows involving metadata processing, embedding
+              generation, vector database indexing, semantic search, and context-aware retrieval of UI components.</span>
           </div>
           <div class="highlight-item">
             <i class="fas fa-chevron-right"></i>
-            <span>Developed AI-powered modules using <strong>Python, LangChain, LangGraph, Florence-2,</strong> and
-              modern AI frameworks for automotive UI intelligence.</span>
+            <span>Incorporated <strong>DIMS</strong> into Android Automotive using <strong>MediaPipe-based Multi-Driver
+                Recognition</strong> to enable driver identification, profile switching, and restoration of vehicle
+              settings, including seat and cabin preferences.</span>
+          </div>
+          <div class="highlight-item">
+            <i class="fas fa-chevron-right"></i>
+            <span>Built <strong>Adaptive Personalization Workflows</strong> to monitor user activities, preferences,
+              application usage, and frequently visited locations, enabling context-aware experiences and personalized
+              music recommendations.</span>
+          </div>
+          <div class="highlight-item">
+            <i class="fas fa-chevron-right"></i>
+            <span>Engineered <strong>100+ User-Assistance Tools</strong> for email management, meeting scheduling,
+              rescheduling, and task automation using <strong>MCP Servers</strong>, enabling AI agents to interact with
+              internal tools and external services through <strong>OAuth 2.0 Authentication and Authorization</strong>.</span>
+          </div>
+          <div class="highlight-item">
+            <i class="fas fa-chevron-right"></i>
+            <span>Connected AI and backend services to Android Automotive using <strong>Python, REST APIs, WebSockets,
+                and Android System Services</strong> to support intelligent automation and personalized user experiences.</span>
           </div>
         </div>
         <div class="exp-tech-stack">
+          <span class="tech-badge">Qwen3-30B-A3B</span>
           <span class="tech-badge">LangChain</span>
           <span class="tech-badge">LangGraph</span>
-          <span class="tech-badge">Florence-2</span>
-          <span class="tech-badge">Llama</span>
+          <span class="tech-badge">MCP Servers</span>
+          <span class="tech-badge">MediaPipe</span>
+          <span class="tech-badge">Android Automotive (AAOS)</span>
           <span class="tech-badge">Python</span>
-          <span class="tech-badge">Spring Boot</span>
-          <span class="tech-badge">WebSockets</span>
-          <span class="tech-badge">Multimodal AI</span>
-        </div>
-      </div>
-
-      <div class="exp-card">
-        <div class="exp-card-header">
-          <div class="exp-company-info">
-            <div class="company-logo-wrap secondary-logo">
-              <i class="fas fa-code company-logo-icon"></i>
-            </div>
-            <div>
-              <h3 class="company-name">Spotnies LLP</h3>
-              <span class="company-sub">Remote Internship</span>
-            </div>
-          </div>
-          <div class="exp-meta">
-            <span class="exp-location"><i class="fas fa-map-marker-alt"></i> Remote</span>
-          </div>
-        </div>
-        <div class="exp-role">
-          <h4>Backend Developer Intern</h4>
-          <span class="exp-period"><i class="far fa-calendar-alt"></i> Mar 2025 – Jun 2025</span>
-        </div>
-        <div class="exp-highlights">
-          <div class="highlight-item">
-            <i class="fas fa-chevron-right"></i>
-            <span>Designed and developed <strong>RESTful APIs</strong> using Spring Boot to support operational workflow
-              processing for internal business services.</span>
-          </div>
-          <div class="highlight-item">
-            <i class="fas fa-chevron-right"></i>
-            <span>Integrated backend services with <strong>MySQL databases</strong>, implementing data validation, error
-              handling, and optimized query logic.</span>
-          </div>
-          <div class="highlight-item">
-            <i class="fas fa-chevron-right"></i>
-            <span>Improved service-layer performance by refactoring business logic and streamlining database operations
-              for production reliability.</span>
-          </div>
-        </div>
-        <div class="exp-tech-stack">
-          <span class="tech-badge">Spring Boot</span>
-          <span class="tech-badge">Java</span>
           <span class="tech-badge">REST APIs</span>
-          <span class="tech-badge">MySQL</span>
-          <span class="tech-badge">Backend Engineering</span>
+          <span class="tech-badge">WebSockets</span>
+          <span class="tech-badge">OAuth 2.0</span>
         </div>
       </div>
 
@@ -511,202 +700,218 @@
   <!-- ===== PROJECTS SECTION ===== -->
   <section class="work" id="projects">
     <div class="section-header">
-      <span class="section-tag">Portfolio</span>
-      <h2 class="heading">AI <span>Projects</span></h2>
-      <p class="section-desc">Enterprise-grade AI systems built for real-world impact.</p>
+      <span class="section-tag">System Implementations</span>
+      <h2 class="heading">Featured <span>Projects</span></h2>
+      <p class="section-desc">Automotive AI, RAG, Agentic Workflows, and On-Device Predictive Maintenance systems.</p>
     </div>
 
     <div class="projects-grid">
 
-      <!-- Featured Project -->
-      <div class="project-card featured-project">
+      <!-- Project 1: UI-Genie -->
+      <article class="project-card featured-project observe-anim">
         <div class="project-image-area">
-          <div class="project-placeholder featured-placeholder">
-            <div class="placeholder-bg">
-              <div class="placeholder-icon"><i class="fas fa-car-side"></i></div>
-              <div class="placeholder-lines">
-                <div class="ph-line"></div>
-                <div class="ph-line short"></div>
-                <div class="ph-line"></div>
-              </div>
-            </div>
+          <div class="project-hud-banner">
+            <span class="hud-code">PRJ-01 // HMI DESIGN INTELLIGENCE</span>
+            <span class="project-badge featured-badge">RAG &amp; LLM</span>
           </div>
-          <div class="project-badges">
-            <span class="project-badge featured-badge">⭐ Featured</span>
-            <span class="project-badge enterprise-badge">Enterprise</span>
+          <div class="project-schematic rag-anim">
+            <div class="schematic-flow">
+              <span class="rag-node">Figma HMI</span>
+              <i class="fas fa-arrow-right flow-arrow"></i>
+              <span class="rag-node">Semantic JSON</span>
+              <i class="fas fa-arrow-right flow-arrow"></i>
+              <span class="rag-node">Qwen3-30B + Vector DB</span>
+            </div>
           </div>
         </div>
         <div class="project-info">
-          <h3 class="project-title">UI Genie – AI-Powered Automotive HMI Platform</h3>
+          <h3 class="project-title">UI-Genie – RAG-Based Generative AI System for Automotive HMI Design Understanding</h3>
           <p class="project-desc">
-            Architected an enterprise AI platform that converts Figma automotive HMI designs into structured
-            AI-ready scene representations using multimodal AI workflows. Implemented real-time WebSocket
-            synchronization and Florence-2 + Llama-based semantic component classification.
+            A RAG-based Generative AI system that ingests automotive HMI screens from Figma, performs hierarchical and
+            component-level semantic parsing into structured JSON metadata, and enables similarity-based retrieval of
+            reusable UI components using Qwen3-30B-A3B.
           </p>
           <div class="project-features">
-            <div class="feature-item"><i class="fas fa-check"></i> AI Scene Graph Generation</div>
-            <div class="feature-item"><i class="fas fa-check"></i> Real-time WebSocket Sync</div>
-            <div class="feature-item"><i class="fas fa-check"></i> Multimodal AI Pipelines</div>
-            <div class="feature-item"><i class="fas fa-check"></i> PNG/SVG Export</div>
-            <div class="feature-item"><i class="fas fa-check"></i> Semantic HMI Classification</div>
-            <div class="feature-item"><i class="fas fa-check"></i> LangGraph Orchestration</div>
+            <div class="feature-item"><i class="fas fa-check"></i> Figma-Integrated Ingestion Pipeline</div>
+            <div class="feature-item"><i class="fas fa-check"></i> Hierarchical &amp; Semantic Parsing</div>
+            <div class="feature-item"><i class="fas fa-check"></i> Qwen3-30B-A3B Classification</div>
+            <div class="feature-item"><i class="fas fa-check"></i> Vector DB Similarity Retrieval</div>
           </div>
           <div class="project-tech">
-            <span>LangChain</span><span>LangGraph</span><span>Florence-2</span>
-            <span>Llama</span><span>Spring Boot</span><span>WebSockets</span>
-            <span>Python</span><span>SVG/PNG</span>
+            <span>Qwen3-30B-A3B</span><span>RAG</span><span>Embeddings</span>
+            <span>Vector Database</span><span>Figma API</span><span>Python</span>
           </div>
           <div class="project-links">
-            <a href="#" class="proj-btn proj-demo"><i class="fas fa-external-link-alt"></i> Enterprise Project</a>
+            <button type="button" class="proj-btn proj-demo view-details-btn" data-project="uigenie">
+              <i class="fas fa-terminal"></i> View Details
+            </button>
           </div>
         </div>
-      </div>
+      </article>
 
-      <!-- Project 2 -->
-      <div class="project-card">
+      <!-- Project 2: AI-Powered Hyper-Personalization -->
+      <article class="project-card observe-anim">
         <div class="project-image-area">
-          <div class="project-placeholder auto-placeholder">
-            <div class="placeholder-bg">
-              <div class="placeholder-icon"><i class="fas fa-mobile-alt"></i></div>
-            </div>
+          <div class="project-hud-banner">
+            <span class="hud-code">PRJ-02 // IN-CABIN INTELLIGENCE</span>
+            <span class="project-badge android-badge">AAOS &amp; Agentic AI</span>
           </div>
-          <div class="project-badges">
-            <span class="project-badge android-badge">Android Automotive</span>
+          <div class="project-schematic dims-card-anim">
+            <div class="mini-face-badge" aria-hidden="true">
+              <svg viewBox="0 0 48 48" width="36" height="36" fill="none">
+                <rect x="4" y="4" width="40" height="40" rx="6" stroke="#22d3ee" stroke-dasharray="6 4" />
+                <circle cx="24" cy="21" r="8" stroke="#38bdf8" stroke-width="1.4" />
+                <circle class="mini-landmark" cx="21" cy="19" r="1.4" fill="#22d3ee" />
+                <circle class="mini-landmark" cx="27" cy="19" r="1.4" fill="#22d3ee" />
+                <path d="M13 36 C15 30, 33 30, 35 36" stroke="#38bdf8" stroke-width="1.4" />
+              </svg>
+              <span class="mini-match-tag">PROFILE MATCHED</span>
+            </div>
+            <div class="schematic-flow">
+              <span>MediaPipe DIMS</span>
+              <i class="fas fa-arrow-right flow-arrow"></i>
+              <span>AAOS Profiles</span>
+              <i class="fas fa-arrow-right flow-arrow"></i>
+              <span>LangGraph + MCP</span>
+            </div>
           </div>
         </div>
         <div class="project-info">
-          <h3 class="project-title">Hyper Personalization Platform</h3>
+          <h3 class="project-title">AI-Powered Hyper-Personalization &amp; Intelligent Automotive Assistant</h3>
           <p class="project-desc">
-            AI-powered Android Automotive personalization platform supporting driver recognition, intelligent
-            recommendations, predictive navigation, and personalized infotainment experiences.
+            Identity-aware automotive personalization system combining MediaPipe multi-driver recognition, automatic
+            restoration of cabin and vehicle configurations on AAOS, and LangChain/LangGraph + MCP agentic workflows
+            across 100+ user-assistance tools.
           </p>
           <div class="project-tech">
-            <span>Android Automotive</span><span>Kotlin</span><span>AI Personalization</span>
-            <span>Room DB</span><span>MVVM</span>
+            <span>Android Automotive OS</span><span>MediaPipe</span><span>LangChain</span>
+            <span>LangGraph</span><span>MCP</span><span>OAuth 2.0</span>
           </div>
-
+          <div class="project-links">
+            <button type="button" class="proj-btn proj-demo view-details-btn" data-project="personalization">
+              <i class="fas fa-terminal"></i> View Details
+            </button>
+          </div>
         </div>
-      </div>
+      </article>
 
-      <!-- Project 3 -->
-      <div class="project-card">
+      <!-- Project 3: Predictive Vehicle Maintenance (ONNX & DealerGenie) -->
+      <article class="project-card observe-anim">
         <div class="project-image-area">
-          <div class="project-placeholder rag-placeholder">
-            <div class="placeholder-bg">
-              <div class="placeholder-icon"><i class="fas fa-search"></i></div>
-            </div>
+          <div class="project-hud-banner">
+            <span class="hud-code">PRJ-03 // ON-DEVICE DIAGNOSTICS</span>
+            <span class="project-badge rag-badge">ONNX &amp; ML</span>
           </div>
-          <div class="project-badges">
-            <span class="project-badge rag-badge">RAG</span>
+          <div class="project-schematic diag-card-anim">
+            <div class="diag-scan-bar" aria-hidden="true"></div>
+            <div class="diag-health-strip">
+              <span class="health-pill">P1: CAN</span>
+              <span class="health-pill">P2: CAN</span>
+              <span class="health-pill">P3: CAN</span>
+              <span class="health-pill">P4: CAN</span>
+              <span class="health-pill">P5: CAN</span>
+            </div>
+            <div class="schematic-flow">
+              <span>CAN Telemetry (5 Params)</span>
+              <i class="fas fa-arrow-right flow-arrow"></i>
+              <span>Random Forest (ONNX)</span>
+              <i class="fas fa-arrow-right flow-arrow"></i>
+              <span>DealerGenie</span>
+            </div>
           </div>
         </div>
         <div class="project-info">
-          <h3 class="project-title">Enterprise RAG Platform</h3>
+          <h3 class="project-title">Predictive Vehicle Maintenance – ONNX On-Device Inference &amp; DealerGenie</h3>
           <p class="project-desc">
-            Retrieval-Augmented Generation pipelines using vector databases and semantic search for enterprise knowledge
-            systems, enabling intelligent document Q&A at scale.
+            Random Forest-based predictive vehicle maintenance model trained on CAN-derived telemetry across five
+            vehicle health parameters and deployed in an Android application using ONNX Runtime for on-device
+            inference and DealerGenie Platform connectivity.
           </p>
           <div class="project-tech">
-            <span>LangChain</span><span>ChromaDB</span><span>Pinecone</span>
-            <span>OpenAI</span><span>Gemini</span><span>Python</span>
+            <span>Random Forest</span><span>CAN Telemetry</span><span>ONNX Runtime</span>
+            <span>Android</span><span>DealerGenie Platform</span><span>Python</span>
           </div>
-
-        </div>
-      </div>
-
-      <!-- Project 4 -->
-      <div class="project-card">
-        <div class="project-image-area">
-          <div class="project-placeholder backend-placeholder">
-            <div class="placeholder-bg">
-              <div class="placeholder-icon"><i class="fas fa-server"></i></div>
-            </div>
-          </div>
-          <div class="project-badges">
-            <span class="project-badge backend-badge">Backend</span>
+          <div class="project-links">
+            <button type="button" class="proj-btn proj-demo view-details-btn" data-project="maintenance">
+              <i class="fas fa-terminal"></i> View Details
+            </button>
           </div>
         </div>
-        <div class="project-info">
-          <h3 class="project-title">Enterprise AI Backend</h3>
-          <p class="project-desc">
-            Scalable backend services supporting enterprise AI platforms using modular APIs, real-time synchronization,
-            and production-grade architecture for high-throughput AI workflows.
-          </p>
-          <div class="project-tech">
-            <span>Spring Boot</span><span>Java</span><span>REST APIs</span>
-            <span>WebSockets</span><span>MySQL</span><span>PostgreSQL</span>
-          </div>
-
-        </div>
-      </div>
+      </article>
 
     </div>
   </section>
 
-  <!-- ===== AUTOMOTIVE AI SECTION ===== -->
+  <!-- ===== AUTOMOTIVE AI SPECIALIZATION SECTION ===== -->
   <section class="automotive" id="automotive">
     <div class="section-header">
-      <span class="section-tag">Specialization</span>
-      <h2 class="heading">Automotive AI <span>Engineering</span></h2>
-      <p class="section-desc">Driving the future of intelligent vehicle systems through AI-powered automotive solutions.
-      </p>
+      <span class="section-tag">Core Engineering Domains</span>
+      <h2 class="heading">Building Intelligence into <span>Every Vehicle.</span></h2>
+      <p class="section-desc">End-to-end automotive AI capabilities spanning in-cabin intelligence, HMI design, and
+        on-device diagnostics.</p>
     </div>
     <div class="automotive-grid">
       <div class="auto-card">
-        <div class="auto-icon"><i class="fab fa-android"></i></div>
-        <h4>Android Automotive</h4>
-        <p>Building production-grade automotive apps on Android Automotive OS for modern vehicle platforms.</p>
+        <div class="auto-card-top">
+          <div class="auto-icon"><i class="fas fa-id-badge"></i></div>
+          <span class="auto-code">DOMAIN // 01</span>
+        </div>
+        <h4>Driver Monitoring &amp; Recognition</h4>
+        <p>Incorporated DIMS into Android Automotive using MediaPipe-based Multi-Driver Recognition for reliable driver
+          identification and seamless profile switching.</p>
       </div>
       <div class="auto-card">
-        <div class="auto-icon"><i class="fas fa-user-circle"></i></div>
-        <h4>Hyper Personalization</h4>
-        <p>AI-driven driver profiles enabling personalized vehicle experiences, preferences, and intelligent adaptation.
-        </p>
+        <div class="auto-card-top">
+          <div class="auto-icon"><i class="fas fa-sliders-h"></i></div>
+          <span class="auto-code">DOMAIN // 02</span>
+        </div>
+        <h4>Intelligent Vehicle Personalization</h4>
+        <p>Built Adaptive Personalization Workflows that restore seat and cabin preferences and learn from app usage,
+          locations, and music preferences.</p>
       </div>
       <div class="auto-card">
-        <div class="auto-icon"><i class="fas fa-id-badge"></i></div>
-        <h4>Driver Recognition</h4>
-        <p>AI systems that identify drivers and automatically configure vehicle settings for a seamless experience.</p>
+        <div class="auto-card-top">
+          <div class="auto-icon"><i class="fas fa-layer-group"></i></div>
+          <span class="auto-code">DOMAIN // 03</span>
+        </div>
+        <h4>Automotive Generative AI (HMI)</h4>
+        <p>Developed UI-Genie to parse Figma automotive HMI screens into hierarchical semantic JSON and retrieve reusable
+          components via Qwen3-30B-A3B and RAG.</p>
       </div>
       <div class="auto-card">
-        <div class="auto-icon"><i class="fas fa-route"></i></div>
-        <h4>Predictive Navigation</h4>
-        <p>Context-aware navigation that learns from driving patterns to deliver intelligent route predictions.</p>
+        <div class="auto-card-top">
+          <div class="auto-icon"><i class="fas fa-wrench"></i></div>
+          <span class="auto-code">DOMAIN // 04</span>
+        </div>
+        <h4>Predictive Vehicle Maintenance</h4>
+        <p>Trained a Random Forest model on CAN-derived telemetry across five vehicle health parameters and deployed it
+          on Android via ONNX Runtime with DealerGenie connectivity.</p>
       </div>
       <div class="auto-card">
-        <div class="auto-icon"><i class="fas fa-tachometer-alt"></i></div>
-        <h4>Vehicle HMI / Cluster</h4>
-        <p>Designing intelligent instrument cluster and HMI systems that adapt to driver context and conditions.</p>
+        <div class="auto-card-top">
+          <div class="auto-icon"><i class="fab fa-android"></i></div>
+          <span class="auto-code">DOMAIN // 05</span>
+        </div>
+        <h4>Android Automotive OS Integration</h4>
+        <p>Connected Python AI services, REST APIs, and WebSockets directly to Android Automotive and Android System
+          Services for real-time vehicle workflows.</p>
       </div>
       <div class="auto-card">
-        <div class="auto-icon"><i class="fas fa-music"></i></div>
-        <h4>Smart Infotainment</h4>
-        <p>AI-powered infotainment systems with recommendation engines and context-aware content delivery.</p>
-      </div>
-      <div class="auto-card">
-        <div class="auto-icon"><i class="fas fa-desktop"></i></div>
-        <h4>Digital Cockpit</h4>
-        <p>Next-gen digital cockpit experiences integrating AI intelligence into unified vehicle displays.</p>
-      </div>
-      <div class="auto-card">
-        <div class="auto-icon"><i class="fas fa-brain"></i></div>
-        <h4>Vehicle AI Engine</h4>
-        <p>Core AI inference engines for real-time decision making within the vehicle compute environment.</p>
-      </div>
-      <div class="auto-card">
-        <div class="auto-icon"><i class="fas fa-sliders-h"></i></div>
-        <h4>Context-Aware AI</h4>
-        <p>Sensor fusion and context analysis to drive real-time personalization across vehicle systems.</p>
+        <div class="auto-card-top">
+          <div class="auto-icon"><i class="fas fa-robot"></i></div>
+          <span class="auto-code">DOMAIN // 06</span>
+        </div>
+        <h4>AI-Powered Automotive Assistance</h4>
+        <p>Architected LangChain, LangGraph, and MCP Server workflows with 100+ OAuth 2.0-authenticated tools for
+          email, scheduling, and task automation.</p>
       </div>
     </div>
   </section>
-
-
 
   <!-- ===== EDUCATION SECTION ===== -->
   <section class="education" id="education">
     <div class="section-header">
-      <span class="section-tag">Academic Background</span>
+      <span class="section-tag">Academic Foundation</span>
       <h2 class="heading">My <span>Education</span></h2>
     </div>
     <div class="education-grid">
@@ -715,36 +920,34 @@
           <i class="fas fa-graduation-cap"></i>
         </div>
         <div class="edu-content">
-          <div class="edu-degree-tag">B.Tech</div>
-          <h3>Artificial Intelligence & Machine Learning</h3>
-          <p class="edu-institution"><i class="fas fa-university"></i> St. Mary's Engineering College, Hyderabad</p>
+          <div class="edu-degree-tag">Bachelor of Technology</div>
+          <h3>Artificial Intelligence &amp; Machine Learning</h3>
+          <p class="edu-institution"><i class="fas fa-university"></i> St. Mary’s Engineering College, Hyderabad</p>
           <div class="edu-meta">
-            <span class="edu-year"><i class="far fa-calendar-alt"></i> 2022 – 2025</span>
+            <span class="edu-year"><i class="far fa-calendar-alt"></i> 2025</span>
             <span class="edu-status completed"><i class="fas fa-check-circle"></i> Completed</span>
             <span class="edu-cgpa"><i class="fas fa-star"></i> CGPA: 7.1</span>
           </div>
-          <div class="edu-highlights">
-            <span>Machine Learning</span>
-            <span>Deep Learning</span>
-            <span>NLP</span>
-            <span>Computer Vision</span>
-            <span>Data Structures</span>
-            <span>AI Systems</span>
-          </div>
         </div>
       </div>
-      <div class="edu-card">
-        <div class="edu-icon diploma-icon">
+    </div>
+  </section>
+
+  <!-- ===== ACHIEVEMENTS SECTION ===== -->
+  <section class="achievements" id="achievements">
+    <div class="section-header">
+      <span class="section-tag">Recognition</span>
+      <h2 class="heading">Achievements &amp; <span>Recognition</span></h2>
+    </div>
+    <div class="achievements-grid">
+      <div class="achievement-card">
+        <div class="achievement-icon">
           <i class="fas fa-award"></i>
         </div>
-        <div class="edu-content">
-          <div class="edu-degree-tag diploma-tag">Diploma</div>
-          <h3>Electronics & Communication Engineering</h3>
-          <p class="edu-institution"><i class="fas fa-university"></i> Govt. Polytechnic Medchal</p>
-          <div class="edu-meta">
-            <span class="edu-year"><i class="far fa-calendar-alt"></i> 2019 – 2022</span>
-            <span class="edu-status completed"><i class="fas fa-check-circle"></i> Completed</span>
-          </div>
+        <div class="achievement-content">
+          <span class="achievement-org">Quest Global</span>
+          <h3>Top Contributor Recognition – Quest Global</h3>
+          <p>Recognized for delivering AI-powered automotive solutions.</p>
         </div>
       </div>
     </div>
@@ -753,9 +956,10 @@
   <!-- ===== CONTACT SECTION ===== -->
   <section class="contact" id="contact">
     <div class="section-header">
-      <span class="section-tag">Get In Touch</span>
-      <h2 class="heading">Let's <span>Connect</span></h2>
-      <p class="section-desc">Open to AI Engineering opportunities, collaborations, and enterprise projects.</p>
+      <span class="section-tag">Establish Connection</span>
+      <h2 class="heading">Let’s <span>Connect</span></h2>
+      <p class="section-desc">Open to Automotive AI, Generative AI, Agentic AI, and Android Automotive Engineering
+        opportunities.</p>
     </div>
     <div class="contact-grid">
       <div class="contact-info">
@@ -765,11 +969,11 @@
             <h4>Currently Open To</h4>
           </div>
           <div class="open-roles">
+            <span><i class="fas fa-car"></i> Automotive AI Engineer</span>
             <span><i class="fas fa-robot"></i> AI Software Engineer</span>
             <span><i class="fas fa-brain"></i> Generative AI Engineer</span>
             <span><i class="fas fa-network-wired"></i> Agentic AI Developer</span>
-            <span><i class="fas fa-server"></i> Backend Engineering</span>
-            <span><i class="fas fa-car"></i> Automotive AI Engineer</span>
+            <span><i class="fab fa-android"></i> Android Automotive (AAOS)</span>
           </div>
         </div>
         <div class="contact-links">
@@ -787,20 +991,27 @@
               <span class="link-value">+91 8688934220</span>
             </div>
           </a>
-          <a href="https://www.linkedin.com/in/srimehar-thirunagari-18b82a268/" target="_blank" class="contact-link"
-            id="contact-linkedin">
+          <a href="https://www.linkedin.com/in/srimehar-thirunagari-18b82a268/" target="_blank"
+            rel="noopener noreferrer" class="contact-link" id="contact-linkedin">
             <div class="contact-link-icon linkedin-icon"><i class="fab fa-linkedin"></i></div>
             <div class="contact-link-info">
               <span class="link-label">LinkedIn</span>
               <span class="link-value">srimehar-thirunagari</span>
             </div>
           </a>
-
+          <a href="https://github.com/Mehar123456" target="_blank" rel="noopener noreferrer" class="contact-link"
+            id="contact-github">
+            <div class="contact-link-icon github-icon"><i class="fab fa-github"></i></div>
+            <div class="contact-link-info">
+              <span class="link-label">GitHub</span>
+              <span class="link-value">Mehar123456</span>
+            </div>
+          </a>
           <div class="contact-link no-hover" id="contact-location">
             <div class="contact-link-icon location-icon"><i class="fas fa-map-marker-alt"></i></div>
             <div class="contact-link-info">
               <span class="link-label">Location</span>
-              <span class="link-value">Hyderabad, Telangana, India</span>
+              <span class="link-value">Hyderabad, India</span>
             </div>
           </div>
         </div>
@@ -874,18 +1085,45 @@
     </div>
   </section>
 
+  <!-- ===== PROJECT DETAILS MODAL ===== -->
+  <div id="project-modal" class="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"
+    aria-hidden="true">
+    <div class="project-modal-backdrop" id="modal-backdrop"></div>
+    <div class="project-modal-dialog">
+      <div class="project-modal-header">
+        <div>
+          <span class="hud-code" id="modal-code">PRJ // DETAILS</span>
+          <h3 id="modal-title">Project Title</h3>
+        </div>
+        <button type="button" class="modal-close-btn" id="modal-close" aria-label="Close project details">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      <div class="project-modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
   <!-- ===== FOOTER ===== -->
   <footer class="footer">
     <div class="footer-content">
       <div class="footer-brand">
-        <a href="#home" class="logo">
-          <span class="logo-bracket">&lt;</span>Srimehar<span class="logo-bracket">/&gt;</span>
+        <a href="#home" class="logo" aria-label="Srimehar Thirunagari Home">
+          <svg class="logo-emblem" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M18 2L32 10V26L18 34L4 26V10L18 2Z" stroke="#9a7448" stroke-width="1.8" fill="rgba(154,116,72,0.08)" />
+            <path d="M23 13.5C23 11.5 20.8 10.5 18 10.5C15.2 10.5 13 11.8 13 13.8C13 15.8 15 16.8 18 17.6C21 18.4 23 19.4 23 21.8C23 24 20.8 25.5 18 25.5C15.2 25.5 13 24.2 13 22"
+              stroke="#2b2118" stroke-width="2.1" stroke-linecap="round" />
+          </svg>
+          <span class="logo-text-group">
+            <span class="logo-wordmark">SRIMEHAR</span>
+            <span class="logo-sub">AUTOMOTIVE AI</span>
+          </span>
         </a>
-        <p>AI Software Engineer building intelligent systems that shape the future of technology and automotive AI.</p>
+        <p>Automotive AI &amp; AI Software Engineer building intelligent systems for the next generation of mobility.</p>
         <div class="footer-socials">
-          <a href="https://www.linkedin.com/in/srimehar-thirunagari-18b82a268/" target="_blank" aria-label="LinkedIn"><i
-              class="fab fa-linkedin"></i></a>
-          <a href="https://x.com/srimehar1" target="_blank" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+          <a href="https://www.linkedin.com/in/srimehar-thirunagari-18b82a268/" target="_blank"
+            rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="https://github.com/Mehar123456" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i
+              class="fab fa-github"></i></a>
           <a href="mailto:thirunagarisrimehar@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
         </div>
       </div>
@@ -897,19 +1135,21 @@
         <a href="#experience">Experience</a>
         <a href="#projects">Projects</a>
         <a href="#automotive">Automotive AI</a>
+        <a href="#education">Education</a>
+        <a href="#achievements">Achievements</a>
         <a href="#contact">Contact</a>
       </div>
       <div class="footer-links">
-        <h4>Specializations</h4>
-        <a href="#skills">Generative AI</a>
-        <a href="#skills">Agentic AI</a>
-        <a href="#skills">LangChain / LangGraph</a>
-        <a href="#automotive">Automotive AI</a>
-        <a href="#experience">Backend Engineering</a>
+        <h4>Core Focus</h4>
+        <a href="#automotive">Driver Recognition (DIMS)</a>
+        <a href="#automotive">Vehicle Personalization</a>
+        <a href="#automotive">Automotive Generative AI</a>
+        <a href="#automotive">Predictive Maintenance</a>
+        <a href="#automotive">Android Automotive OS</a>
       </div>
     </div>
     <div class="footer-bottom">
-      <p>© 2025 Srimehar Thirunagari. Crafted with <i class="fas fa-heart"></i> for the AI era.</p>
+      <p>© 2026 Thirunagari Srimehar · Automotive AI Engineering Command Center</p>
     </div>
   </footer>
 
@@ -924,8 +1164,9 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"
     crossorigin="anonymous"></script>
   <script src="https://unpkg.com/scrollreveal"></script>
-  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" crossorigin="anonymous"></script>
   <script src="./assets/js/script.js"></script>
+  <script src="./assets/js/ignition-intro.js"></script>
 </body>
 
 </html>

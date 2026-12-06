@@ -1,0 +1,462 @@
+/* ===================================================
+   CINEMATIC AUTOMOTIVE IGNITION OPENING EXPERIENCE
+   Ivory Cream | Natural Oak | Beige Leather | Champagne Bronze | Espresso
+   =================================================== */
+
+.ignition-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: #231911;
+  color: #faf7f2;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 0.75s cubic-bezier(0.4, 0, 0.2, 1), visibility 0.75s ease;
+}
+
+.ignition-overlay.is-hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+/* Full-screen Cockpit Background (assets/images/Into.png / Into-mobile.jpg) */
+.ignition-bg-wrap {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.ignition-bg-wrap picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.ignition-cockpit-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  filter: brightness(0.62) saturate(0.95);
+  transform: scale(1.03);
+  transition: filter 1.2s ease, transform 1.8s ease, opacity 0.9s ease;
+}
+
+.ignition-overlay.ignited .ignition-cockpit-img {
+  filter: brightness(0.84) saturate(1.08);
+  transform: scale(1);
+}
+
+.ignition-overlay.transitioning-out .ignition-cockpit-img {
+  filter: brightness(0.28) blur(3px);
+  opacity: 0.25;
+}
+
+/* Warm Sunlight & Ambient Dashboard Glow */
+.ignition-vignette {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 50% 42%, rgba(212, 175, 118, 0.08), rgba(26, 18, 12, 0.72) 75%),
+    linear-gradient(180deg, rgba(26, 18, 12, 0.68) 0%, rgba(26, 18, 12, 0.25) 45%, rgba(26, 18, 12, 0.84) 100%);
+  pointer-events: none;
+}
+
+.ignition-ambient-glow {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 50% 56%, rgba(214, 169, 102, 0.28), transparent 58%);
+  opacity: 0;
+  transition: opacity 1s ease;
+  pointer-events: none;
+}
+
+.ignition-overlay.ignited .ignition-ambient-glow {
+  opacity: 1;
+}
+
+/* Champagne Instrument Cluster Scan Line */
+.ignition-scan-sweep {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 48%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, rgba(226, 189, 128, 0.85), transparent);
+  box-shadow: 0 0 18px rgba(212, 175, 118, 0.65);
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Top Bar */
+.ignition-top-bar {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2.2rem 5%;
+  gap: 1.2rem;
+}
+
+.ignition-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 1.15rem;
+  letter-spacing: 0.16rem;
+  color: #f3e5cf;
+  background: rgba(35, 25, 17, 0.72);
+  border: 1px solid rgba(212, 175, 118, 0.38);
+  padding: 0.65rem 1.4rem;
+  border-radius: 99px;
+  backdrop-filter: blur(10px);
+}
+
+.ignition-status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #d4af76;
+  box-shadow: 0 0 8px rgba(212, 175, 118, 0.8);
+}
+
+.ignition-overlay.ignited .ignition-status-dot {
+  background: #5cb88a;
+  box-shadow: 0 0 10px rgba(92, 184, 138, 0.85);
+}
+
+.ignition-controls {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.ignition-ctrl-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 1.15rem;
+  letter-spacing: 0.06rem;
+  color: #f5efe6;
+  background: rgba(35, 25, 17, 0.76);
+  border: 1px solid rgba(212, 175, 118, 0.35);
+  padding: 0.7rem 1.35rem;
+  border-radius: 99px;
+  cursor: pointer;
+  backdrop-filter: blur(10px);
+  transition: all 0.25s ease;
+}
+
+.ignition-ctrl-btn:hover {
+  border-color: #e2bd80;
+  color: #e2bd80;
+}
+
+.ignition-ctrl-btn.sound-on {
+  background: rgba(184, 142, 86, 0.26);
+  border-color: #e2bd80;
+  color: #f7e6c4;
+}
+
+/* Center Stage */
+.ignition-center {
+  position: relative;
+  z-index: 3;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 5%;
+  text-align: center;
+}
+
+/* Scene 1: Standby Overlay */
+.standby-panel {
+  max-width: 54rem;
+  transition: opacity 0.45s ease, transform 0.45s ease;
+}
+
+.standby-panel.is-hidden {
+  opacity: 0;
+  transform: translateY(-10px);
+  pointer-events: none;
+  position: absolute;
+}
+
+.standby-kicker {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 1.25rem;
+  letter-spacing: 0.22rem;
+  color: #e2bd80;
+  margin-bottom: 1rem;
+}
+
+.standby-status {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(2.4rem, 4vw, 3.6rem);
+  font-weight: 600;
+  color: #faf7f2;
+  letter-spacing: 0.08rem;
+  margin-bottom: 2.8rem;
+  text-shadow: 0 4px 24px rgba(0, 0, 0, 0.55);
+}
+
+.start-vehicle-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.1rem;
+  padding: 1.6rem 3.4rem;
+  border-radius: 99px;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.65rem;
+  font-weight: 700;
+  letter-spacing: 0.16rem;
+  color: #231911;
+  background: linear-gradient(135deg, #f3e2c3 0%, #d4af76 55%, #b88e56 100%);
+  border: 2px solid rgba(255, 248, 235, 0.7);
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.45), 0 0 28px rgba(212, 175, 118, 0.35);
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.start-vehicle-btn:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 16px 42px rgba(0, 0, 0, 0.55), 0 0 38px rgba(226, 189, 128, 0.55);
+}
+
+.start-vehicle-btn.activating {
+  transform: scale(0.96);
+  background: linear-gradient(135deg, #e2bd80, #9a7448);
+  color: #faf7f2;
+}
+
+.standby-hint {
+  margin-top: 1.4rem;
+  font-size: 1.35rem;
+  color: #e6dac8;
+  opacity: 0.88;
+}
+
+/* Scene 2 & 3: Digital Dashboard & AI Domain Indicators */
+.dashboard-init-panel {
+  width: min(82rem, 100%);
+  opacity: 0;
+  transform: translateY(14px);
+  pointer-events: none;
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.dashboard-init-panel.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.ignition-seq-message {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: clamp(1.35rem, 2.2vw, 1.85rem);
+  letter-spacing: 0.18rem;
+  color: #f3dfb8;
+  margin-bottom: 2.6rem;
+  min-height: 2.8rem;
+}
+
+.ai-domain-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.4rem;
+  text-align: left;
+}
+
+.ai-domain-card {
+  background: rgba(31, 22, 15, 0.82);
+  border: 1px solid rgba(212, 175, 118, 0.28);
+  border-radius: 0.8rem;
+  padding: 1.4rem 1.6rem;
+  backdrop-filter: blur(12px);
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.4s ease, transform 0.4s ease, border-color 0.4s ease;
+}
+
+.ai-domain-card.online {
+  opacity: 1;
+  transform: translateY(0);
+  border-color: rgba(226, 189, 128, 0.65);
+}
+
+.domain-label {
+  display: block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 1.05rem;
+  letter-spacing: 0.08rem;
+  color: #d4af76;
+  margin-bottom: 0.35rem;
+}
+
+.domain-value {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.45rem;
+  font-weight: 600;
+  color: #faf7f2;
+}
+
+/* Scene 4: Pearl-White Autonomous Concept Vehicle Showcase */
+.pearl-transition-stage {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at 60% 45%, #ffffff 0%, #f5efe4 55%, #e8dcc8 100%);
+  opacity: 0;
+  pointer-events: none;
+  padding: 4rem 7%;
+}
+
+.pearl-transition-stage.active {
+  opacity: 1;
+}
+
+.pearl-vehicle-wrap {
+  width: min(54rem, 90vw);
+  text-align: center;
+}
+
+.pearl-vehicle-svg {
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 24px 36px rgba(43, 33, 24, 0.18));
+}
+
+.pearl-caption {
+  margin-top: 1.4rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 1.2rem;
+  letter-spacing: 0.18rem;
+  color: #7a5832;
+}
+
+/* Bottom Progress */
+.ignition-bottom-bar {
+  position: relative;
+  z-index: 3;
+  padding: 2rem 5%;
+}
+
+.ignition-progress-track {
+  height: 3px;
+  background: rgba(250, 247, 242, 0.16);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.ignition-progress-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #9a7448, #d4af76, #f3e2c3);
+}
+
+/* Replay Ignition Button in Hero Footer */
+.replay-ignition-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 1.1rem;
+  color: var(--primary-dark);
+  background: rgba(154, 116, 72, 0.12);
+  border: 1px solid var(--border);
+  padding: 0.35rem 0.9rem;
+  border-radius: 0.45rem;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.replay-ignition-btn:hover {
+  background: var(--primary);
+  color: #fff;
+}
+
+@media (max-width: 1023px) {
+  .ai-domain-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 767px) {
+  .ignition-cockpit-img {
+    object-position: center 45%;
+  }
+  .ignition-brand {
+    display: none;
+  }
+  .ignition-top-bar {
+    padding: 1.4rem 4.5%;
+    justify-content: flex-end;
+  }
+  .ignition-ctrl-btn {
+    min-height: 44px;
+    padding: 0.7rem 1.2rem;
+    backdrop-filter: none;
+    background: rgba(35, 25, 17, 0.88);
+  }
+  .ignition-center {
+    justify-content: flex-end;
+    padding-bottom: 3.5rem;
+  }
+  .standby-status {
+    font-size: clamp(2rem, 6.2vw, 2.8rem);
+    margin-bottom: 2rem;
+  }
+  .start-vehicle-btn {
+    min-height: 52px;
+    width: min(100%, 30rem);
+    padding: 1.4rem 2.2rem;
+    font-size: 1.5rem;
+  }
+  .ai-domain-grid {
+    grid-template-columns: 1fr;
+    gap: 0.85rem;
+  }
+  .ai-domain-card {
+    padding: 1rem 1.3rem;
+    backdrop-filter: none;
+    background: rgba(31, 22, 15, 0.9);
+  }
+  .ignition-seq-message {
+    margin-bottom: 1.4rem;
+    font-size: 1.25rem;
+  }
+}
+
+@media (max-width: 359px) {
+  .ignition-controls {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .ignition-ctrl-btn {
+    font-size: 1.05rem;
+    padding: 0.6rem 1rem;
+  }
+  .domain-value {
+    font-size: 1.3rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ignition-overlay {
+    display: none !important;
+  }
+}
